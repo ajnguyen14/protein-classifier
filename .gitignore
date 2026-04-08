@@ -1,0 +1,32 @@
+# Data
+data/raw/
+data/embeddings/
+data/clusters/
+
+# Large files
+*.fasta
+*.fa
+*.gz
+*.h5
+*.hdf5
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Experiments
+checkpoints/
+wandb/
+logs/
+*.ckpt
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
